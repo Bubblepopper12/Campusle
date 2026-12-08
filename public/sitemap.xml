@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://campusle.com/</loc><changefreq>daily</changefreq></url>
-  <url><loc>https://campusle.com/archive/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://campusle.com/archive/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://campusle.com/how-to-play.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://campusle.com/about.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://campusle.com/privacy.html</loc><changefreq>yearly</changefreq></url>
@@ -61,4 +61,5 @@
   <url><loc>https://campusle.com/archive/54.html</loc><lastmod>2026-12-04</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://campusle.com/archive/55.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://campusle.com/archive/56.html</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://campusle.com/archive/57.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq></url>
 </urlset>
